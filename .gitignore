@@ -1,0 +1,6 @@
+.DS_Store
+*.pem
+/app/go.mod
+/app/go.sum
+/app/data
+*_example.json

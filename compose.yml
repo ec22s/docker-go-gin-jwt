@@ -1,0 +1,7 @@
+services:
+  go:
+    build: .
+    ports:
+      - "8008:80"
+    volumes:
+      - ./app:/app
